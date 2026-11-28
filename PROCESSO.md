@@ -10,6 +10,23 @@ versão, pedi de novo:
 > como o futebol, pois torço para o Cruzeiro Esporte Clube, curto músicas, então tem
 > que melhorar muito mesmo, está muito cru, sem sal."
 
+### Como eu escreveria esse prompt hoje
+
+Meu pedido funcionou, mas foi vago e precisou de uma segunda tentativa. Depois de ver
+os modelos de prompt da aula, eu reescreveria assim, já de primeira:
+
+> Crie a capa do álbum da minha vida, quadrada, em 3000 × 3000 px, com estilo de capa
+> de álbum profissional. Ela precisa ter seis elementos: o título "Carregando...", meu
+> nome artístico "Davi Felipe", uma imagem central, uma paleta de três cores, um fundo
+> e um selo pequeno. A imagem central deve juntar música e futebol: um disco de vinil
+> com uma bola no rótulo. Use as cores do Cruzeiro (azul royal e branco) e o verde de
+> terminal, que representa a cibersegurança. O título deve usar uma fonte de videogame,
+> e eu quero no máximo duas fontes. Sem escudos ou marcas de clubes. A capa precisa
+> continuar legível em tamanho de miniatura de celular.
+
+A diferença é que essa versão diz o formato, os seis elementos, as cores com o motivo
+de cada uma e as regras da atividade. Assim a IA não precisa adivinhar o que eu gosto.
+
 ## O que a IA devolveu
 
 - **Versão 1 (descartada):** uma capa em pixel art, com meu avatar de costas digitando
