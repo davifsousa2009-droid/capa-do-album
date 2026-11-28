@@ -10,7 +10,7 @@ Faz parte do meu [portfólio](https://github.com/davifsousa2009-droid/portfolio)
 | Arquivo | O que é |
 |---------|---------|
 | [capa.png](capa.png) | A capa, em 3000 × 3000 px |
-| tracklist.md | Cinco faixas e uma bônus (em breve) |
+| [tracklist.md](tracklist.md) | Cinco faixas e uma bônus |
 | [encarte.md](encarte.md) | O motivo de cada escolha da capa |
 | [PROCESSO.md](PROCESSO.md) | Como cheguei ao resultado com a IA |
 | [versao-1-descartada.png](versao-1-descartada.png) | A primeira versão, que eu descartei |
